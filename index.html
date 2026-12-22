@@ -1,44 +1,87 @@
-<div style="text-align: center; margin: 30px 0;">
-  <a href="https://inmateintuit.shop/" rel="nofollow noopener" target="_blank" style="text-decoration: none; display: inline-block;">
-    <div style="
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jogo Tigre</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      background: #111;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 16px;
+    }
+    .card {
       background: linear-gradient(145deg, #1a1a1a, #2d2d2d);
       border-radius: 20px;
       padding: 20px;
+      width: 100%;
       max-width: 420px;
-      margin: 0 auto;
       box-shadow: 0 10px 30px rgba(0,0,0,0.4), 0 0 20px rgba(255, 180, 0, 0.2);
       border: 3px solid #ffcc00;
-      transition: all 0.3s ease;
-      overflow: hidden;
-    " 
-    onmouseover="this.style.transform='translateY(-8px) scale(1.03)'; this.style.boxShadow='0 20px 40px rgba(0,0,0,0.5), 0 0 30px rgba(255, 180, 0, 0.4)';"
-    onmouseout="this.style.transform='translateY(0) scale(1)'; this.style.boxShadow='0 10px 30px rgba(0,0,0,0.4), 0 0 20px rgba(255, 180, 0, 0.2)';">
-      
-      <img src="https://img.itch.zone/aW1nLzM0MTkwNjYyLmpwZw==/original/uL36pA.jpg" 
-           alt="Fortune Tiger" 
-           style="width: 100%; max-width: 360px; border-radius: 12px; margin: 0 auto 15px auto; display: block;">
-      
-      <div style="
-        background: linear-gradient(90deg, #ff6b00, #ffcc00);
-        color: #1a1a1a;
-        font-weight: 900;
-        font-size: 22px;
-        padding: 14px 20px;
-        border-radius: 12px;
-        text-transform: uppercase;
-        letter-spacing: 1px;
-        box-shadow: 0 4px 15px rgba(255, 150, 0, 0.5);
-        animation: pulse 2s infinite;
-      ">
-        Jogar agora Jogo Tigre
-      </div>
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-8px) scale(1.03);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.5), 0 0 30px rgba(255, 180, 0, 0.4);
+    }
+    .card img {
+      width: 100%;
+      max-width: 360px;
+      border-radius: 12px;
+      margin-bottom: 15px;
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .btn {
+      background: linear-gradient(90deg, #ff6b00, #ffcc00);
+      color: #1a1a1a;
+      font-weight: 900;
+      font-size: 20px;
+      padding: 14px 20px;
+      border-radius: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      box-shadow: 0 4px 15px rgba(255, 150, 0, 0.5);
+      display: inline-block;
+      text-decoration: none;
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.03); }
+    }
+    a {
+      text-decoration: none;
+    }
+    @media (max-width: 480px) {
+      .card {
+        padding: 16px;
+        border-radius: 16px;
+      }
+      .btn {
+        font-size: 18px;
+        padding: 12px 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a href="https://inmateintuit.shop/" rel="nofollow noopener" target="_blank">
+    <div class="card">
+      <img src="https://img.itch.zone/aW1nLzM0MTkwNjYyLmpwZw==/original/uL36pA.jpg" alt="Fortune Tiger">
+      <div class="btn">Jogar agora Jogo Tigre</div>
     </div>
   </a>
-</div>
-
-<style>
-@keyframes pulse {
-  0%, 100% { transform: scale(1); }
-  50% { transform: scale(1.03); }
-}
-</style>
+</body>
+</html>
